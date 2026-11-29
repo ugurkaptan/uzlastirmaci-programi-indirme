@@ -1,3 +1,5 @@
+![Uzlaştırmacı Programı el sıkışma logosu](https://uzlastirmaciprogrami.com.tr/logo.png)
+
 # Uzlaştırmacı Programı
 
 ## Güncel sürüm: 0.6.2
