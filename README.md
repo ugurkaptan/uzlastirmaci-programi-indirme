@@ -6,7 +6,7 @@
 
 [**Windows kurulum dosyasını indir (0.6.3)**](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/download/v0.6.3/Uzlastirmaci_Programi_0_6_3_Yonetici_Gerektirmeyen_Kurulum.exe) · [Sürüm notları ve doğrulama bilgisi](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.3)
 
-Windows 10/11 (x64) için yönetici gerektirmeyen kurulum paketi. Dosya yaklaşık 40,9 MB'tır.
+Windows 10/11 (x64) için yönetici gerektirmeyen kurulum paketi. Dosya yaklaşık 42,9 MB'tır.
 
 ### 0.6.3 sürümündeki yenilikler
 
