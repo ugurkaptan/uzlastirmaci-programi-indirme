@@ -2,31 +2,26 @@
 
 # Uzlaştırmacı Programı
 
-## Güncel sürüm: 0.6.3
+## Güncel sürüm: 0.6.5
 
-[**Windows kurulum dosyasını indir (0.6.3)**](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/download/v0.6.3/Uzlastirmaci_Programi_0_6_3_Yonetici_Gerektirmeyen_Kurulum.exe) · [Sürüm notları ve doğrulama bilgisi](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.3)
+[**Windows kurulum dosyasını indir (0.6.5)**](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/download/v0.6.5/Uzlastirmaci_Programi_0_6_5_Yonetici_Gerektirmeyen_Kurulum.exe) · [Sürüm notları ve doğrulama bilgisi](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.5)
 
-Windows 10/11 (x64) için yönetici gerektirmeyen kurulum paketi. Dosya yaklaşık 42,9 MB'tır.
+Windows 10/11 (x64) için, yönetici izni istemeyen kurulum paketi. Boyut 43.028.662 bayt (43,0 MB).
 
-### 0.6.3 sürümündeki yenilikler
+### 0.6.5 sürümünde ne değişti
 
-- Çok sayıda taraf içeren gönderme kararlarında avukat/müdafi eşleştirmesi için güvenli öneriler sunulur.
-- SSÇ, A.S.Ç. ve yaşı küçük mağdur taraflar için dosyadaki bilgilere göre vasi, veli veya yasal temsilci önerileri sunulur. Öneriler kullanıcı kontrolü olmadan kaydedilmez; belirsiz eşleşmeler kullanıcıya bırakılır.
-- Şüpheliye ait suç bilgisi, suç tarihi ve avukat sıralaması düzenlendi; avukat için T.C. kimlik numarası zorunlu değildir.
-- Kullanım kılavuzu yenilendi; önceki dosya ve çıktı özellikleri korunmuştur.
+- Her şüphelinin suçu, suç tarihi ve yeri o şüpheliye yazılır; mağdur ayrı bağ olarak tutulur. Çok taraflı dosyalarda suçun kaybolması düzeltildi.
+- Görevlendirme tutanağındaki vasi, kimin vasisiyse ona önerilir ve teklif formunda görünür.
+- Avukattan yalnız ad-soyad alınır; adın altındaki e-tebligat numarası okunmaz.
+- "Suça sürüklenen çocuk", "Suçtan zarar gören" ve 7593 sayılı Kanunla gelen "Adli süreçteki çocuk" yazımları tanınır.
+- Belgeyle karşılaştırılması gereken bağlarda "öneri" notu çıkar; not, "karşılaştırdım" kutusu işaretlenince kalkar.
 
-### Kurulum ve doğrulama
+Ayrıntı ve sınama sonuçları sürüm notundadır.
 
-0.6.3 için 151 test çalıştırıldı: 141'i başarılı, 10'u bu ortamda bulunmayan yerel örnek dosyalar nedeniyle atlandı. Paketlenmiş uygulama ve kurulum ayrıca doğrulandı.
+Kurulum dosyası dijital olarak imzalanmamıştır. SHA-256: `AF8C2A43F6D51758063AF93EA4C6C3E5BB092DCC5BB55714151D48888C82EDE2`. İlk çalıştırmada Windows veya antivirüs taraması zaman alabilir.
 
-Kurulum dosyası dijital olarak imzalanmamıştır; Windows yayıncıyı doğrulayamayabilir ve tarayıcı veya antivirüs uyarısı gösterebilir. SHA-256: `C7FD34E07AA3BF6D75A0A78FCBA239ED4771802BC3D2877FBC765C3E537748BB`.
+Program bağımsız masaüstü yazılımıdır; Adalet Bakanlığı veya herhangi bir Cumhuriyet Başsavcılığının resmî ürünü değildir. Program internete bilgi göndermez. Kayıtlar ve belgeler şifrelenmez; kurumunuzun onayladığı konumlarda saklayın.
 
-Program bağımsız bir masaüstü yazılımıdır; Adalet Bakanlığı veya herhangi bir Cumhuriyet Başsavcılığının resmî ürünü değildir. Dosya kayıtları ve oluşturulan belgeler program tarafından şifrelenmez; yalnızca kurumunuzca onaylanan depolama konumlarını kullanın. Masraf toplamı resmî sarf kararı değildir.
+[Resimli kullanım kılavuzu ve daha fazla bilgi](https://uzlastirmaciprogrami.com.tr/) · Destek: [uzlastirmaciprogrami@gmail.com](mailto:uzlastirmaciprogrami@gmail.com)
 
-[Resimli kullanım kılavuzunu ve daha fazla bilgiyi web sitesinde görüntüleyin](https://uzlastirmaciprogrami.com.tr/).
-
-Destek: [uzlastirmaciprogrami@gmail.com](mailto:uzlastirmaciprogrami@gmail.com)
-
----
-
-Önceki sürümler: [0.6.2 sürüm notları ve indirme](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.2) · [0.6.1 sürüm notları ve indirme](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.1).
+Önceki sürümler: [0.6.4](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.4) · [0.6.3](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.3) · [0.6.2](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.2) · [0.6.1](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.1).
