@@ -2,26 +2,26 @@
 
 # Uzlaştırmacı Programı
 
-## Güncel sürüm: 0.6.9
+## Güncel sürüm: 0.7.0
 
-[**Windows kurulum dosyasını indir (0.6.9)**](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/download/v0.6.9/Uzlastirmaci_Programi_0_6_9_Yonetici_Gerektirmeyen_Kurulum.exe) · [Sürüm notları ve doğrulama bilgisi](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.9)
+[**Windows kurulum dosyasını indir (0.7.0)**](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/download/v0.7.0/Uzlastirmaci_Programi_0_7_0_Yonetici_Gerektirmeyen_Kurulum.exe) · [Sürüm notları ve doğrulama bilgisi](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.7.0)
 
-Windows 10/11 (x64) için, yönetici izni istemeyen kurulum paketi. Boyut 36.171.309 bayt (36,2 MB).
+Windows 10/11 (x64) için, yönetici izni istemeyen kurulum paketi. Boyut 36.472.284 bayt (36,5 MB).
 
-### 0.6.9 sürümünde ne değişti
+### 0.7.0 sürümünde ne değişti
 
-Vasi ve veli sıfatı belgede yazdığı gibi alınıyor; yaş suç tarihine göre ölçülüyor. Yeni ekran yok.
+0. bölümün sağında geçmiş uzlaştırma dosyaları ve tarih-saatli görüşme notları; teslim edilen dosyaya artık süre uyarısı gelmiyor.
 
-- Kararda adın yanında "vasi" yazılan kişi Vasi alınır; temsil ettiği kişi reşitse kısıtlama kararını kontrol etmeniz için uyarı verilir.
-- "Veli" yazılan kişide ve görevlendirmedeki vasi satırında, temsil edilen kişi suç tarihinde 18 yaşını doldurmuşsa kayıt "Taraf ile ilgili taraf" kalır; suç tarihinde çocuksa, bugün reşit olsa da Veli/Vasi kalır.
-- Suç tarihi yazılı değilse görevlendirme tarihine bakılır. Kayyım belgede yazdığı gibi alınır.
+- Geçmiş dosyalar kayıtlardan ve otomatik yedeklerden kendiliğinden listelenir; tek tıklama tarafları ve notları gösterir, çift tıklama dosyayı açar.
+- Görüşme notuna tarih ve saat kendiliğinden yazılır; "Rapora al" işaretli notlar raporda Yapılan görüşmeler tablosuna girer.
+- Teslim yazısı eski bir kayıtta ya da yedekte olsa da, dosya klasöründe "teslim" adlı bir belge bulunsa da uyarı verilmez; uyarıdaki Teslim edildi düğmesiyle de işaretlenebilir.
 
 Ayrıntı ve sınama sonuçları sürüm notundadır.
 
-Kurulum dosyası dijital olarak imzalanmamıştır. SHA-256: `A9FF8FBB19369958F35860BC76BB63FB0E390B32A70F4A66E42AD4FEE6BC51C2`. İlk çalıştırmada Windows veya antivirüs taraması zaman alabilir.
+Kurulum dosyası dijital olarak imzalanmamıştır. SHA-256: `CB8CBA62D401C2FEAFF44627A7C0F4E39262B07F935F5FB34E31587ABFF41C29`. İlk çalıştırmada Windows veya antivirüs taraması zaman alabilir.
 
-Program bağımsız masaüstü yazılımıdır; Adalet Bakanlığı veya herhangi bir Cumhuriyet Başsavcılığının resmî ürünü değildir. Program internete bilgi göndermez. Kayıtlar ve belgeler şifrelenmez; kurumunuzun onayladığı konumlarda saklayın.
+Program bağımsız masaüstü yazılımıdır; Adalet Bakanlığı veya herhangi bir Cumhuriyet Başsavcılığının resmî ürünü değildir. Program internete bilgi göndermez. Kayıtlar, belgeler ve görüşme notları şifrelenmez; kurumunuzun onayladığı konumlarda saklayın.
 
 [Resimli kullanım kılavuzu ve daha fazla bilgi](https://uzlastirmaciprogrami.com.tr/) · Destek: [uzlastirmaciprogrami@gmail.com](mailto:uzlastirmaciprogrami@gmail.com)
 
-Önceki sürümler: [0.6.8](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.8) · [0.6.7](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.7) · [0.6.6](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.6) · [0.6.5](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.5) · [0.6.4](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.4) · [0.6.3](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.3) · [0.6.2](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.2) · [0.6.1](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.1).
+Önceki sürümler: [0.6.9](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.9) · [0.6.8](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.8) · [0.6.7](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.7) · [0.6.6](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.6) · [0.6.5](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.5) · [0.6.4](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.4) · [0.6.3](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.3) · [0.6.2](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.2) · [0.6.1](https://github.com/ugurkaptan/uzlastirmaci-programi-indirme/releases/tag/v0.6.1).
